@@ -83,7 +83,7 @@ chmod -R 755 uploads/
 | `/admin/` | Admin login |
 **Default admin credentials (change before production):**
 - Username: `admin`
-- Password: `salon2024`
+- Password: set in `config/secrets.php` (`ADMIN_PASSWORD`)
 Update authentication in [admin/login.php](admin/login.php) and use password hashing for production deployments.
 ---
 ## Project structure

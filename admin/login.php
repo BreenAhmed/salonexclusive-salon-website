@@ -14,8 +14,8 @@ if ($_POST) {
     $username = $_POST['username'] ?? '';
     $password = $_POST['password'] ?? '';
     
-    // Simple authentication (in production, use proper password hashing)
-    if ($username === 'admin' && $password === 'salon2024') {
+    // Admin password is set in config/secrets.php (ADMIN_PASSWORD)
+    if ($username === 'admin' && defined('ADMIN_PASSWORD') && ADMIN_PASSWORD !== '' && hash_equals(ADMIN_PASSWORD, $password)) {
         $_SESSION['admin_logged_in'] = true;
         $_SESSION['admin_username'] = $username;
         header('Location: index.php');
@@ -183,13 +183,6 @@ if ($_POST) {
                 </a>
             </div>
             
-            <div class="mt-4 p-3 bg-light rounded">
-                <small class="text-muted">
-                    <strong>Demo Login:</strong><br>
-                    Brukernavn: <code>admin</code><br>
-                    Passord: <code>salon2024</code>
-                </small>
-            </div>
         </div>
     </div>
     

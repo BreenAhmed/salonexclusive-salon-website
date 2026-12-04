@@ -5,7 +5,7 @@ A comprehensive admin panel for managing your salon website content, products, b
 
 ## 🔐 Login Credentials
 - **Username:** `admin`
-- **Password:** `salon2024`
+- **Password:** set in `config/secrets.php` (`ADMIN_PASSWORD`)
 
 ## 📋 Features
 
@@ -97,7 +97,7 @@ admin/
 
 2. **Login with credentials:**
    - Username: `admin`
-   - Password: `salon2024`
+   - Password: set in `config/secrets.php` (`ADMIN_PASSWORD`)
 
 3. **Navigate through sections:**
    - Use the sidebar to access different management areas

@@ -5,10 +5,13 @@
  */
 
 // Database configuration
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'u100517965_saloon');
-define('DB_USER', 'u100517965_saloon');
-define('DB_PASS', 'Brezzo#0751');
+// Credentials live in config/secrets.php, which is git-ignored. Copy config/secrets.example.php to create it.
+$secrets = is_file(__DIR__ . '/secrets.php') ? require __DIR__ . '/secrets.php' : [];
+define('ADMIN_PASSWORD', $secrets['ADMIN_PASSWORD'] ?? getenv('ADMIN_PASSWORD') ?: '');
+define('DB_HOST', $secrets['DB_HOST'] ?? getenv('DB_HOST') ?: 'localhost');
+define('DB_NAME', $secrets['DB_NAME'] ?? getenv('DB_NAME') ?: '');
+define('DB_USER', $secrets['DB_USER'] ?? getenv('DB_USER') ?: '');
+define('DB_PASS', $secrets['DB_PASS'] ?? getenv('DB_PASS') ?: '');
 define('DB_CHARSET', 'utf8mb4');
 
 /**
