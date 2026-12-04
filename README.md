@@ -84,5 +84,5 @@ Database credentials and the admin password are never committed — they live in
 ---
 
 <div align="center">
-Built by <a href="https://github.com/BreenAhmed">Breen</a> · <a href="https://www.brezzo.co">Brezzo</a>
+Built by <a href="https://github.com/BreenAhmed">Breen</a>
 </div>
