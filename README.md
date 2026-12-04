@@ -4,6 +4,7 @@
 
 **Full-stack website for Salon Exclusive: hair care, styling and the Re-born, STAS and Logomatter product lines, with a complete admin panel.**
 
+[![Live site](https://img.shields.io/badge/live-salonexclusive.no-B76E79?style=flat-square)](https://salonexclusive.no)
 ![PHP](https://img.shields.io/badge/PHP-7.4+-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
